@@ -1,0 +1,18 @@
+{
+  "name": "taksh",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vite build --logLevel warn && node scripts/check.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-latin": "^6.0.0",
+    "@fontsource/cinzel-decorative": "^6.0.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
